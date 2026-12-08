@@ -1,0 +1,66 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    name: Python ${{ matrix.python }} (${{ matrix.os }}${{ matrix.oldest && ', oldest dependencies' || '' }})
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest]
+        python: ["3.10", "3.11", "3.12", "3.13"]
+        include:
+          - os: macos-latest
+            python: "3.13"
+          - os: windows-latest
+            python: "3.13"
+          - os: ubuntu-latest
+            python: "3.10"
+            oldest: true
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Install
+        run: python -m pip install -e ".[test]"
+      - name: Pin the oldest supported dependencies
+        if: matrix.oldest
+        run: python -m pip install "numpy==1.23.*" "scipy==1.9.*" "matplotlib==3.6.*"
+      - name: Test
+        run: python -m pytest --cov=submov --cov-report=term-missing
+
+  seed-stress:
+    # The same tests with different random starting points: catches tests that only pass by luck.
+    name: Tests with shifted seeds (offset ${{ matrix.offset }})
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        offset: [1, 2, 3]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: python -m pip install -e ".[test]"
+      - run: python -m pytest tests -m "not slow"
+        env:
+          SUBMOV_TEST_SEED_OFFSET: ${{ matrix.offset }}
+
+  lint-docs-build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: python -m pip install -e ".[dev]"
+      - run: ruff check . && ruff format --check .
+      - run: mkdocs build --strict
+      - run: python -m build && twine check dist/*

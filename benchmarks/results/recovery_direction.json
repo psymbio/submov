@@ -1,0 +1,353 @@
+[
+ {
+  "overlap": 0.25,
+  "angle": 0.0,
+  "cost_at_truth": 1.976912066810979e-30,
+  "cost_at_optimum": 1.976912066810979e-30,
+  "onset_error": 0.0,
+  "duration_error": 0.0,
+  "amplitude_error": 0.0
+ },
+ {
+  "overlap": 0.25,
+  "angle": 15.0,
+  "cost_at_truth": 6.102346768893436e-07,
+  "cost_at_optimum": 3.938700330882997e-07,
+  "onset_error": 0.00013487094068875827,
+  "duration_error": 0.0002006220104655565,
+  "amplitude_error": 0.00023500165175061039
+ },
+ {
+  "overlap": 0.25,
+  "angle": 30.0,
+  "cost_at_truth": 9.644366824602059e-06,
+  "cost_at_optimum": 6.15898455969541e-06,
+  "onset_error": 0.0005499583002039898,
+  "duration_error": 0.0008075643949169153,
+  "amplitude_error": 0.0009424656099821238
+ },
+ {
+  "overlap": 0.25,
+  "angle": 45.0,
+  "cost_at_truth": 4.7817070574642044e-05,
+  "cost_at_optimum": 3.0002094813838375e-05,
+  "onset_error": 0.0012680261901506507,
+  "duration_error": 0.0018566658874762387,
+  "amplitude_error": 0.0021531375193506452
+ },
+ {
+  "overlap": 0.25,
+  "angle": 60.0,
+  "cost_at_truth": 0.0001466671360106797,
+  "cost_at_optimum": 8.976834380022227e-05,
+  "onset_error": 0.0023320431135158692,
+  "duration_error": 0.0033782108890776374,
+  "amplitude_error": 0.003868277351703253
+ },
+ {
+  "overlap": 0.25,
+  "angle": 75.0,
+  "cost_at_truth": 0.0003440819912942365,
+  "cost_at_optimum": 0.00020411749132265536,
+  "onset_error": 0.0037375975368302283,
+  "duration_error": 0.0054587230954527,
+  "amplitude_error": 0.006179105182288702
+ },
+ {
+  "overlap": 0.25,
+  "angle": 90.0,
+  "cost_at_truth": 0.0006780455418632354,
+  "cost_at_optimum": 0.000387749047480325,
+  "onset_error": 0.00554794639712175,
+  "duration_error": 0.008049868396558302,
+  "amplitude_error": 0.009162550451552898
+ },
+ {
+  "overlap": 0.25,
+  "angle": 105.0,
+  "cost_at_truth": 0.001178610099492743,
+  "cost_at_optimum": 0.0006480800645605607,
+  "onset_error": 0.0076842599527245925,
+  "duration_error": 0.011182462004396876,
+  "amplitude_error": 0.012675519789566936
+ },
+ {
+  "overlap": 0.25,
+  "angle": 120.0,
+  "cost_at_truth": 0.0018579771552336979,
+  "cost_at_optimum": 0.000983996380686827,
+  "onset_error": 0.010106649342218832,
+  "duration_error": 0.014719278058715646,
+  "amplitude_error": 0.016643379642089284
+ },
+ {
+  "overlap": 0.25,
+  "angle": 135.0,
+  "cost_at_truth": 0.002698097944398904,
+  "cost_at_optimum": 0.0013867057585357095,
+  "onset_error": 0.01260407988466472,
+  "duration_error": 0.018395200628296804,
+  "amplitude_error": 0.020733847685234452
+ },
+ {
+  "overlap": 0.25,
+  "angle": 150.0,
+  "cost_at_truth": 0.0036335203076242207,
+  "cost_at_optimum": 0.0018367739054791247,
+  "onset_error": 0.014924714078296653,
+  "duration_error": 0.02182749475770429,
+  "amplitude_error": 0.02452104656932752
+ },
+ {
+  "overlap": 0.25,
+  "angle": 165.0,
+  "cost_at_truth": 0.004520306392630056,
+  "cost_at_optimum": 0.0022848980254752235,
+  "onset_error": 0.016730657713448283,
+  "duration_error": 0.024512504513823252,
+  "amplitude_error": 0.027466179313655026
+ },
+ {
+  "overlap": 0.25,
+  "angle": 180.0,
+  "cost_at_truth": 0.005053576009544518,
+  "cost_at_optimum": 0.0025847823157092316,
+  "onset_error": 0.017595939259760773,
+  "duration_error": 0.025798622749557576,
+  "amplitude_error": 0.02885756479529844
+ },
+ {
+  "overlap": 0.5,
+  "angle": 0.0,
+  "cost_at_truth": 1.686046256054451e-30,
+  "cost_at_optimum": 1.686046256054451e-30,
+  "onset_error": 0.0,
+  "duration_error": 0.0,
+  "amplitude_error": 0.0
+ },
+ {
+  "overlap": 0.5,
+  "angle": 15.0,
+  "cost_at_truth": 9.640314847863275e-06,
+  "cost_at_optimum": 5.049776250306104e-06,
+  "onset_error": 0.0005204743323536931,
+  "duration_error": 0.0006854978929141664,
+  "amplitude_error": 0.0013381800324864246
+ },
+ {
+  "overlap": 0.5,
+  "angle": 30.0,
+  "cost_at_truth": 0.00015494059211864804,
+  "cost_at_optimum": 7.735448274330536e-05,
+  "onset_error": 0.0022917313176862297,
+  "duration_error": 0.0029862695177542697,
+  "amplitude_error": 0.005423305856464888
+ },
+ {
+  "overlap": 0.5,
+  "angle": 45.0,
+  "cost_at_truth": 0.000789568698351769,
+  "cost_at_optimum": 0.00036563239284245313,
+  "onset_error": 0.005476650359792057,
+  "duration_error": 0.007087869857882345,
+  "amplitude_error": 0.014493172401825127
+ },
+ {
+  "overlap": 0.5,
+  "angle": 60.0,
+  "cost_at_truth": 0.0025134814336268637,
+  "cost_at_optimum": 0.0010486951889370397,
+  "onset_error": 0.010362971683842814,
+  "duration_error": 0.013307601105012168,
+  "amplitude_error": 0.0289701914268905
+ },
+ {
+  "overlap": 0.5,
+  "angle": 75.0,
+  "cost_at_truth": 0.006170939343795752,
+  "cost_at_optimum": 0.002254892351971399,
+  "onset_error": 0.01723794200539197,
+  "duration_error": 0.021456888672048313,
+  "amplitude_error": 0.04574397146240339
+ },
+ {
+  "overlap": 0.5,
+  "angle": 90.0,
+  "cost_at_truth": 0.01280680075231701,
+  "cost_at_optimum": 0.0039784572820112645,
+  "onset_error": 0.025836810165119073,
+  "duration_error": 0.03206604602538676,
+  "amplitude_error": 0.06056295329342476
+ },
+ {
+  "overlap": 0.5,
+  "angle": 105.0,
+  "cost_at_truth": 0.02353077700945523,
+  "cost_at_optimum": 0.005996172246849037,
+  "onset_error": 0.03642942300304375,
+  "duration_error": 0.04523688635047707,
+  "amplitude_error": 0.08601635993141044
+ },
+ {
+  "overlap": 0.5,
+  "angle": 120.0,
+  "cost_at_truth": 0.03922236141913498,
+  "cost_at_optimum": 0.007810747183792985,
+  "onset_error": 0.049161578252365556,
+  "duration_error": 0.061311697628834705,
+  "amplitude_error": 0.11513009168527433
+ },
+ {
+  "overlap": 0.5,
+  "angle": 135.0,
+  "cost_at_truth": 0.06001067086706852,
+  "cost_at_optimum": 0.008750994519369825,
+  "onset_error": 0.06382964569653193,
+  "duration_error": 0.08038792844834397,
+  "amplitude_error": 0.14625872636567905
+ },
+ {
+  "overlap": 0.5,
+  "angle": 150.0,
+  "cost_at_truth": 0.08449052443837186,
+  "cost_at_optimum": 0.008531856216532028,
+  "onset_error": 0.07891414370311944,
+  "duration_error": 0.10075474037500359,
+  "amplitude_error": 0.1759750890491797
+ },
+ {
+  "overlap": 0.5,
+  "angle": 165.0,
+  "cost_at_truth": 0.10858120659380198,
+  "cost_at_optimum": 0.008137925939161073,
+  "onset_error": 0.09112249514482929,
+  "duration_error": 0.11784110199907322,
+  "amplitude_error": 0.19888285381385906
+ },
+ {
+  "overlap": 0.5,
+  "angle": 180.0,
+  "cost_at_truth": 0.12261805353119933,
+  "cost_at_optimum": 0.008836706188342286,
+  "onset_error": 0.096778941910583,
+  "duration_error": 0.1260233559438968,
+  "amplitude_error": 0.2091359670288001
+ },
+ {
+  "overlap": 0.75,
+  "angle": 0.0,
+  "cost_at_truth": 1.3634362049131166e-30,
+  "cost_at_optimum": 1.3634362049131166e-30,
+  "onset_error": 0.0,
+  "duration_error": 0.0,
+  "amplitude_error": 0.0
+ },
+ {
+  "overlap": 0.75,
+  "angle": 15.0,
+  "cost_at_truth": 2.7115135339905014e-05,
+  "cost_at_optimum": 1.3191587098327862e-05,
+  "onset_error": 0.00033912481567163755,
+  "duration_error": 2.9519604816341527e-05,
+  "amplitude_error": 0.003160620929627489
+ },
+ {
+  "overlap": 0.75,
+  "angle": 30.0,
+  "cost_at_truth": 0.0004477074102141429,
+  "cost_at_optimum": 0.00017913148263465416,
+  "onset_error": 0.006885640189543851,
+  "duration_error": 0.007379064957065529,
+  "amplitude_error": 0.026643170222378942
+ },
+ {
+  "overlap": 0.75,
+  "angle": 45.0,
+  "cost_at_truth": 0.0023897887226036496,
+  "cost_at_optimum": 0.0007103018093967847,
+  "onset_error": 0.01874366700224589,
+  "duration_error": 0.021386237112221762,
+  "amplitude_error": 0.0710934570860996
+ },
+ {
+  "overlap": 0.75,
+  "angle": 60.0,
+  "cost_at_truth": 0.008142580018377086,
+  "cost_at_optimum": 0.0017735334894790748,
+  "onset_error": 0.031721093157930924,
+  "duration_error": 0.03665808866127662,
+  "amplitude_error": 0.12050810182262495
+ },
+ {
+  "overlap": 0.75,
+  "angle": 75.0,
+  "cost_at_truth": 0.021929716749415306,
+  "cost_at_optimum": 0.0035784902083535017,
+  "onset_error": 0.044320075899292544,
+  "duration_error": 0.0500486483615854,
+  "amplitude_error": 0.16344328737268488
+ },
+ {
+  "overlap": 0.75,
+  "angle": 90.0,
+  "cost_at_truth": 0.0513509063847979,
+  "cost_at_optimum": 0.006432672164483011,
+  "onset_error": 0.05655179798143661,
+  "duration_error": 0.061583813235094875,
+  "amplitude_error": 0.191856858054545
+ },
+ {
+  "overlap": 0.75,
+  "angle": 105.0,
+  "cost_at_truth": 0.10986689238387085,
+  "cost_at_optimum": 0.010715935863133073,
+  "onset_error": 0.0692477415923381,
+  "duration_error": 0.07259407343501512,
+  "amplitude_error": 0.2601287950697644
+ },
+ {
+  "overlap": 0.75,
+  "angle": 120.0,
+  "cost_at_truth": 0.22035080021435133,
+  "cost_at_optimum": 0.016673009311593625,
+  "onset_error": 0.08425749391882509,
+  "duration_error": 0.0850547009444883,
+  "amplitude_error": 0.33313246883048875
+ },
+ {
+  "overlap": 0.75,
+  "angle": 135.0,
+  "cost_at_truth": 0.41693873331115555,
+  "cost_at_optimum": 0.023524428797439895,
+  "onset_error": 0.1041822924558844,
+  "duration_error": 0.1026909695322803,
+  "amplitude_error": 0.40522801887428334
+ },
+ {
+  "overlap": 0.75,
+  "angle": 150.0,
+  "cost_at_truth": 0.7313951185731984,
+  "cost_at_optimum": 0.026546296095057053,
+  "onset_error": 0.13352627345388357,
+  "duration_error": 0.13301580706011545,
+  "amplitude_error": 0.4669864879585117
+ },
+ {
+  "overlap": 0.75,
+  "angle": 165.0,
+  "cost_at_truth": 1.1294630637367218,
+  "cost_at_optimum": 0.506747762256418,
+  "onset_error": 0.7148353086604401,
+  "duration_error": 0.2248282746696738,
+  "amplitude_error": 0.965924897382803
+ },
+ {
+  "overlap": 0.75,
+  "angle": 180.0,
+  "cost_at_truth": 1.383935869242498,
+  "cost_at_optimum": 0.5005353193298605,
+  "onset_error": 0.6280060768521566,
+  "duration_error": 0.2133172481800315,
+  "amplitude_error": 0.9999997729145484
+ }
+]

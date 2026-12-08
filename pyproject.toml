@@ -1,0 +1,83 @@
+[build-system]
+requires = ["hatchling>=1.21"]
+build-backend = "hatchling.build"
+
+[project]
+name = "submov"
+dynamic = ["version"]
+description = "Decompose 1D, 2D and 3D movements into minimum-jerk submovements"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "GPL-3.0-only"
+license-files = ["LICENSE"]
+authors = [{ name = "Maeghal Jain" }, { email = "maeghaljain@gmail.com" }]
+keywords = ["submovements", "minimum jerk", "motor control", "kinematics", "movement decomposition"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Science/Research",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Scientific/Engineering",
+    "Typing :: Typed",
+]
+dependencies = [
+    "numpy>=1.23",
+    "scipy>=1.9",
+    "matplotlib>=3.6",
+]
+
+[project.urls]
+Homepage = "https://psymbio.github.io/"
+
+[project.optional-dependencies]
+test = ["pytest>=7.4", "pytest-cov>=4.1"]
+docs = ["mkdocs>=1.6", "mkdocs-material>=9.5", "mkdocstrings[python]>=0.25"]
+dev = ["submov[test,docs]", "ruff>=0.6", "build>=1.2", "twine>=5.1"]
+
+[tool.hatch.version]
+path = "src/submov/__init__.py"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/submov"]
+
+[tool.hatch.build.targets.sdist]
+include = ["src", "tests", "examples", "conftest.py", "README.md", "CHANGELOG.md", "LICENSE", "NOTICE.md"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests", "src/submov"]
+pythonpath = ["tests"]
+addopts = "-ra --strict-markers --doctest-modules"
+markers = [
+    "slow: long-running statistical checks (deselect with -m 'not slow')",
+]
+filterwarnings = [
+    "error",
+    # deprecations raised inside third-party packages by newer versions of their own dependencies
+    "ignore::DeprecationWarning:matplotlib.*",
+    "ignore::DeprecationWarning:pyparsing.*",
+    "ignore::DeprecationWarning:dateutil.*",
+]
+
+[tool.coverage.run]
+source = ["submov"]
+branch = true
+
+[tool.coverage.report]
+show_missing = true
+exclude_also = ["if TYPE_CHECKING:"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"
+extend-exclude = ["tests/legacy_reference", "*.md"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "UP", "B", "NPY", "SIM"]
+ignore = ["NPY002"]  # the legacy global RandomState is supported on purpose
+
+[tool.ruff.lint.per-file-ignores]
+"src/submov/compat.py" = ["N802"]

@@ -1,0 +1,61 @@
+site_name: submov
+site_description: Decompose 1D, 2D and 3D movements into minimum-jerk submovements
+theme:
+  name: material
+  features:
+    - navigation.sections
+    - content.code.copy
+  palette:
+    - scheme: default
+      primary: indigo
+nav:
+  - Home: index.md
+  - Getting started: quickstart.md
+  - How it works: concepts.md
+  - Validation and benchmarks: validation.md
+  - Known limitations: limitations.md
+  - Moving from the old scripts: migration.md
+  - API reference:
+      - Decomposition: api/decompose.md
+      - Long recordings: api/windows.md
+      - Cost function: api/objective.md
+      - Constraints: api/constraints.md
+      - Minimum-jerk model: api/min_jerk.md
+      - Kinematics and metrics: api/analysis.md
+      - Plotting: api/plotting.md
+      - Data loading: api/io.md
+      - Old names: api/compat.md
+  - Changelog: changelog.md
+  - Contributing: contributing.md
+markdown_extensions:
+  - admonition
+  - attr_list
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.arithmatex:
+      generic: true
+  - pymdownx.highlight
+  - pymdownx.superfences
+  - pymdownx.snippets
+extra_javascript:
+  - https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js
+plugins:
+  - search
+  - mkdocstrings:
+      handlers:
+        python:
+          paths: [src]
+          options:
+            docstring_style: numpy
+            show_source: false
+            show_root_heading: true
+            show_root_full_path: false
+            heading_level: 3
+            members_order: source
+            show_signature_annotations: false
+            separate_signature: true
+exclude_docs: |
+  tables/
+watch:
+  - src/submov
